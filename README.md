@@ -24,17 +24,21 @@ A Flutter application that fetches and displays user information from the JSONPl
 
 ### Home Screen
 
-![Home Screen](screenshots/home.png)
+<p align="center">
+  <img src="screenshots/home.png" width="300">
+</p>
 
 ### Search
 
-![Search](screenshots/search.png)
+<p align="center">
+  <img src="screenshots/search.png" width="300">
+</p>
 
 ### User Details
 
-![User Details](screenshots/details.png)
-
----
+<p align="center">
+  <img src="screenshots/details.png" width="300">
+</p>
 
 ## Folder Structure
 
